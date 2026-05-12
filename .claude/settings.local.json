@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls ~/.ssh/*.pub 2>&1)",
+      "Read(//Users/Sruthi/**)",
+      "Bash(git remote *)"
+    ]
+  }
+}
